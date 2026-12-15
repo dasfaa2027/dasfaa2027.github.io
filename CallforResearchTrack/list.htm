@@ -19,6 +19,7 @@
 <script type="text/javascript" src="../_js/_portletPlugs/sudyNavi/jquery.sudyNav.js"></script>
 <link rel="stylesheet" href="../_upload/tpl/02/82/642/template642/css/style.css%3Fv=1.css" type="text/css">
 <link rel="stylesheet" href="../_upload/tpl/02/82/642/template642/css/cfp.css%3Fv=11.css" type="text/css">
+<link rel="stylesheet" href="../_upload/tpl/02/82/642/template642/css/navigation.css">
 </head>
 <body>
 
@@ -70,6 +71,7 @@
                         </ul>
                     </li>
                     <li><a href="#" target="_self">Program</a></li>
+                    <li class="workshops-nav"><a href="../CallforWorkshops/list.htm#accepted-workshops">Workshops</a></li>
                     <li>
     <a href="#" target="_self" aria-haspopup="true">Participate</a>
     <ul class="dropdown-menu">
@@ -123,34 +125,51 @@
 </ul>
 
 <h3>Topics of Interest</h3>
-<p>Topics of interest for DASFAA 2027 include, but are not limited to:</p>
-<h4>Database Systems</h4>
+<p>Topics of interest for DASFAA 2027 include, but are not limited to, the following areas.</p>
+<h4>Database Foundations</h4>
 <ul>
-    <li>Query processing and optimization</li><li>Indexing and storage systems</li><li>Data models and query languages</li><li>Databases for emerging hardware</li><li>Machine learning in databases</li><li>Data warehousing and Analytic DB</li><li>HTAP databases/Data lakehouses</li><li>Transaction management</li>
+    <li>Query processing and optimization</li>
+    <li>Indexing, storage systems, and transaction management</li>
+    <li>Data models and query languages</li>
+    <li>Databases for emerging hardware</li>
 </ul>
-<h4>Advanced and Domain-Specific Databases</h4>
+<h4>Modern Data Systems</h4>
 <ul>
-    <li>Graph databases/vector databases</li><li>Temporal and spatial databases</li><li>Data streams and time series</li><li>Probabilistic and uncertain databases</li><li>Embedded and mobile databases</li><li>Knowledge management and RDF</li><li>Text and multimedia databases</li>
+    <li>Cloud, parallel, and distributed databases</li>
+    <li>Data warehouses, analytical databases, HTAP databases, and lakehouses</li>
+    <li>Graph, vector, and time-series databases</li>
+    <li>Temporal databases and data streams</li>
+    <li>Probabilistic and uncertain databases</li>
+    <li>Embedded and mobile databases</li>
+    <li>Sensor, IoT, and blockchain data management</li>
 </ul>
-<h4>Data Management for Specialized Applications</h4>
+<h4>Data Science &amp; Analytics</h4>
 <ul>
-    <li>Data processing for VR/AR/MR</li><li>Social network data management</li><li>Statistical and scientific databases</li><li>Sensor and IoT data management</li><li>Cloud, parallel, and distributed databases</li><li>Blockchain data management</li>
+    <li>Data mining and knowledge discovery</li>
+    <li>Graph and social network analytics, knowledge graphs, RDF, and the Semantic Web</li>
+    <li>Spatial databases, text and multimedia databases, and multimodal data</li>
+    <li>Statistical and scientific databases</li>
+    <li>Data management for social networks, VR/AR/MR, bioinformatics, and healthcare</li>
+    <li>Crowdsourcing, digital libraries, and web information systems</li>
 </ul>
-<h4>Data Science &amp; Intelligence and Advanced Applications</h4>
+<h4>AI &amp; Trusted Data</h4>
 <ul>
-    <li>RAG (retrieval-augmented generation)-inspired databases</li><li>Multi-modal LLM</li><li>Data mining and knowledge discovery</li><li>Graph and social network analytics</li><li>Neural networks and deep learning</li><li>Recommendation systems</li><li>Information retrieval and summarization</li><li>Semantic Web and knowledge graphs</li><li>Security, privacy, and trust</li><li>Bioinformatics and healthcare</li><li>Crowdsourcing and digital libraries</li><li>Web information systems</li>
+    <li>Machine learning for databases, neural networks, and deep learning</li>
+    <li>Large language models (LLMs), including multimodal LLMs</li>
+    <li>Retrieval-augmented generation (RAG), information retrieval, summarization, and recommendation systems</li>
+    <li>Data security, privacy, trust, and governance</li>
 </ul>
 
 <h3>Submission Guidelines</h3>
 <p>Paper submission must be in English. All papers will be double-blind reviewed by the Program Committee based on technical quality, relevance to DASFAA, originality, significance, and clarity. All paper submissions will be handled electronically. Any submitted paper violating the length, file type, or formatting requirements will be rejected without review.</p>
 <p>Each submitted paper should include an abstract up to 200 words and be no longer than 16 pages (including references, appendices, etc.) in LNCS (Lecture Notes in Computer Science) format. We encourage authors to cite related work comprehensively. When citing conference papers, please also consider citing their extended journal versions if applicable. All papers must be submitted electronically through the paper submission system in PDF only.</p>
-<p>The submitted papers must not be previously published in a refereed journal or conference and must not be under consideration by any other conference or journal during the DASFAA review process. If the paper is accepted, at least one author must complete the regular registration and attend the conference to present the paper. For no-show authors, their papers will not be included in the proceedings. Accepted papers will be published in the conference proceedings.</p>
+<p>The submitted papers must not be previously published in a refereed journal or conference and must not be under consideration by any other conference or journal during the DASFAA review process. If the paper is accepted, at least one author must complete regular registration and present the paper in person. Accepted full research papers are published in the conference proceedings. No-show papers are excluded from the proceedings.</p>
 
 <h3>Double-Blind Review Policy</h3>
 <p>DASFAA 2027 employs a double-blind review process. Authors must anonymize their submissions rigorously to prevent identity disclosure. Avoid self-citations that reveal authorship.</p>
 
 <h3>Conflicts of Interest</h3>
-<p>Authors must declare conflicts of interest (COIs) using the submission management system. Conflicts include recent collaboration, co-authorship, or personal relationships with PC members.</p>
+<p>Authors must declare conflicts of interest (COIs) in the Microsoft Conference Management Toolkit (CMT). Conflicts include recent collaboration, co-authorship, or personal relationships with PC members.</p>
 <ul>
     <li>X and Y have worked in the same university or company in the past two years, or will be doing so in the next six months on account of an accepted job offer. Different campuses within the same university system do not count as the same university for this purpose - UC Berkeley does not have a conflict with UC Santa Barbara.</li>
     <li>X has been a co-author of a paper with Y in the last three years.</li>
@@ -161,7 +180,7 @@
 <p>It is the full responsibility of all authors of a paper to identify and declare all COIs with members of the Program Committee (reviewers, meta-reviewers, and PC chairs) prior to the submission deadline. Submissions with undeclared conflicts or spurious conflicts will be desk-rejected.</p>
 
 <h3>Acceptance Categories</h3>
-<p>Full research papers: Presented orally (optional poster).</p>
+<p>Accepted full research papers are presented orally, with an optional poster.</p>
 
 <h3>Formatting and Submission</h3>
 <p>Use LNCS format templates available at: <a href="https://www.springer.com/gp/computer-science/lncs/conference-proceedings-guidelines" target="_blank" rel="noopener">https://www.springer.com/gp/computer-science/lncs/conference-proceedings-guidelines</a></p>
@@ -219,7 +238,7 @@
 </div>
 
 
-<script src="../_upload/tpl/02/82/642/template642/js/navigation.js%3Fv=1"></script>
+<script src="../_upload/tpl/02/82/642/template642/js/navigation.js"></script>
 </body>
 </html>
 

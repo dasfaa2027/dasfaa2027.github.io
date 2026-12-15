@@ -673,6 +673,12 @@ body {
     margin-top: 40px;
 }
 
+@media (min-width: 1025px) {
+    .conference-tracks-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
 .topic-item {
     background: #fff;
     padding: 30px 25px;
@@ -724,10 +730,19 @@ body {
     line-height: 1.4;
 }
 
-.topic-item p {
+.topic-item p,
+.topic-item ul {
     font-size: 14px;
     line-height: 1.7;
     color: #666;
+}
+
+.topic-item ul {
+    padding-inline-start: 1.25em;
+}
+
+.topic-item h3 a {
+    color: inherit;
 }
 
 /* Host City Section */
@@ -1225,7 +1240,8 @@ body {
         font-size: 16px;
     }
     
-    .topic-item p {
+    .topic-item p,
+    .topic-item ul {
         font-size: 13px;
     }
     
